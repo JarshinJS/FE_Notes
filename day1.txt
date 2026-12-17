@@ -1,0 +1,15 @@
+Full stack application
+Frontent database backend
+frontend - Html, css, js-react user interface
+Backend - java speingboot
+Database Mysql
+
+
+Backend - business logic
+Frontend - user interface
+Database - Storage engine
+
+Frontend tech - Html - structure, create the layout
+		css - Style
+		javascript - write frontend logic
+		React js - framework for frontend 
