@@ -47,3 +47,14 @@ let filterpdt = cart.filter((c)=>{
 })
 console.log(filterpdt)
 
+
+//find() is used to find single product
+let product = cart.find((e)=>e.id==1)
+console.log(product)
+
+/* Method           purpose                                                 Returns
+   foreach()        Execute for each elements                               undefined
+   map()            Transform elemenrs                                      New array
+   filter()         Select match elements                                   New array
+   find()           Find first matching elements                            elements or undefined
+   reduce()         calculate one result                                    single accumullated value
